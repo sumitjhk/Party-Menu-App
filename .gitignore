@@ -1,0 +1,14 @@
+# Ignore node_modules and build files
+node_modules/
+android/
+ios/
+.expo/
+dist/
+build/
+
+# Do not ignore the app folder
+!/PartyMenuApp/
+!/PartyMenuApp/src/
+!/PartyMenuApp/package.json
+!/PartyMenuApp/package-lock.json
+!/PartyMenuApp/App.tsx
